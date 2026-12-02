@@ -19,12 +19,12 @@
 	},
 	"dependencies": {
 		"@booking/core": "workspace:*",
-		"@mantine/core": "9.8.2",
-		"@mantine/hooks": "9.8.2",
-		"@mantine/notifications": "9.8.2",
+		"@mantine/core": "9.8.3",
+		"@mantine/hooks": "9.8.3",
+		"@mantine/notifications": "9.8.3",
 		"@tabler/icons-react": "3.53.0",
 		"@tanstack/react-router": "1.170.46",
-		"@tanstack/react-start": "1.169.7",
+		"@tanstack/react-start": "1.170.0",
 		"better-sqlite3": "13.2.0",
 		"croner": "11.0.1",
 		"drizzle-orm": "0.45.4",
@@ -34,7 +34,7 @@
 		"web-push": "4.0.0"
 	},
 	"devDependencies": {
-		"@tanstack/router-cli": "1.168.0",
+		"@tanstack/router-cli": "1.168.1",
 		"@types/better-sqlite3": "9.6.0",
 		"@types/node": "26.6.11",
 		"@types/react": "19.3.3",
